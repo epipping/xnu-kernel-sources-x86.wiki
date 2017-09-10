@@ -14,9 +14,7 @@ The three scripts
  - strip-license-man.pl
  - strip-license-script.pl
 
-all of which can be found in the [aforementioned gist](https://gist.github.com/epipping/33220afc91b53bad68c94bf5c49cf2de), strip Apple-style copyright notices from C-style code, man-pages(*), and scripts, respectively.
-
-(*) or rather the format they are typically written in. groff, nroff, troff... I don't know.
+all of which can be found in the [aforementioned gist](https://gist.github.com/epipping/33220afc91b53bad68c94bf5c49cf2de), strip Apple-style copyright notices from C-style code, mdoc, and scripts, respectively.
 
 git-diff has a feature called textconv which can call a program to turns two files into human-readable
 form before performing the diff, which is precisely what we'd want here. It's rather slow in our case so that it
